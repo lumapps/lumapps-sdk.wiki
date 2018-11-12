@@ -37,8 +37,8 @@ With the Chrome developper console , you can check request andresponse payload t
 - [Group Creation](./GroupCreate)
 - [User Profile Update](./UserProfileUpdate)
 - [Media creation](./MediaCreation)
+- [Content Creation](./contentCreate)
 - Post Creation [Soon]
-- Content Creation [Soon]
 
 
 
