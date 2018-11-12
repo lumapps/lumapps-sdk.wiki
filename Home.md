@@ -8,12 +8,10 @@ This document will help you to connect and use LumApps Apis.
 
 Follow [LumApps Api documentation](https://api.lumapps.com/docs/start) for clientID authorisation
 
-About refresh token :
-
-Refresh token can be retrieve using the [Google OAuth2 Playground](https://developers.google.com/oauthplayground/)
+About refresh token : refresh token can be retrieve using the [Google OAuth2 Playground](https://developers.google.com/oauthplayground/)
 Look at [this howto](https://www.youtube.com/watch?v=hfWe1gPCnzc) for more detail about playground usage
 
-- [Authentication and connection](./AuthAndconnect)
+See [Authentication and connection](./AuthAndconnect) to start connecting
 
 
 ### Discover
