@@ -13,6 +13,8 @@ About refresh token :
 Refresh token can be retrieve using the [Google OAuth2 Playground](https://developers.google.com/oauthplayground/)
 Look at [this howto](https://www.youtube.com/watch?v=hfWe1gPCnzc) for more detail about playground usage
 
+- [Authentication and connection](./AuthAndconnect)
+
 
 ### Discover
 
@@ -20,19 +22,24 @@ The front application use the api, every operation performed by the front can be
 
 To get get the current instance or customer id, type '?' on the front application. THese will open a pop up with current page context.
 
-### Common use cases
+The [api explorer](https://lumsites.appspot.com/_ah/api/explorer) can be use to test api.
 
-- [Group Creation](./GroupCreate)
-- [User Profile Update](./UserProfileUpdate)
-- [Media creation](./MediaCreation)
-- Post Creation
-- Content Creation
+With the Chrome developper console , you can check request andresponse payload to various LumApps api calls.
 
 ### Glossary
 
 * Feed: groups
 * Instance : site
 * Customer : plateform
+
+### Common use cases
+
+- [Group Creation](./GroupCreate)
+- [User Profile Update](./UserProfileUpdate)
+- [Media creation](./MediaCreation)
+- Post Creation [Soon]
+- Content Creation [Soon]
+
 
 
 
