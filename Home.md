@@ -1,10 +1,10 @@
 # Lumapps-sdk wiki
 
-This document will help you to connect and use LumApps Api.
+This document will help you to connect and use LumApps Apis.
 
 ## Getting started
 
-# Connect
+### Connect
 
 Follow [LumApps Api documentation](https://api.lumapps.com/docs/start) for clientID authorisation
 
@@ -14,20 +14,21 @@ Refresh token can be retrieve using the [Google OAuth2 Playground](https://devel
 Look at [this howto](https://www.youtube.com/watch?v=hfWe1gPCnzc) for more detail about playground usage
 
 
-# Discover
+### Discover
 
 The front application use the api, every operation performed by the front can be done using the api.
 
 To get get the current instance or customer id, type '?' on the front application. THese will open a pop up with current page context.
 
-# Common use cases
+### Common use cases
 
-- User Profile Update
-- Media creation
+- [Group Creation](./GroupCreate)
+- [User Profile Update](./UserProfileUpdate)
+- [Media creation](./MediaCreation)
 - Post Creation
 - Content Creation
 
-# Glossary
+### Glossary
 
 * Feed: groups
 * Instance : site
