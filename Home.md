@@ -12,7 +12,7 @@ Follow [LumApps Api documentation](https://api.lumapps.com/docs/start) for clien
 About refresh token : refresh token can be retrieve using the [Google OAuth2 Playground](https://developers.google.com/oauthplayground/)
 Look at [this howto](https://www.youtube.com/watch?v=hfWe1gPCnzc) for more detail about playground usage
 
-See [Authentication and connection](./Authentification And Connect) to start connecting
+See [Authentication and connection](./Authentification%20And%20Connect) to start connecting
 
 
 ### Discover
@@ -33,10 +33,10 @@ With the Chrome developper console , you can check request andresponse payload t
 
 ### Common use cases
 
-- [Group Management](./Group Management)
+- [Group Management](./Group%20Management)
 - [User Profile Update](./UserProfileUpdate)
 - [Media creation](./MediaCreation)
-- [Content Creation](./Content Management)
+- [Content Creation](./Content%20Management)
 - Post Creation [Soon]
 
 

@@ -10,7 +10,7 @@ This quick guide will help you startyour first project using the Lumapps SDK
 
 ## Authentication using a bearer token
 
-Lumapps supports multiple ways of authentification. They are explained [here](./AuthAndConnect)
+Lumapps supports multiple ways of authentification. They are explained [here](./Authentification%20And%20Connect)
 The fastest one to implement is the following:
 
 You can obtain your token by logging to your Lumapps account.
