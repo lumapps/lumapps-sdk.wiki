@@ -22,4 +22,4 @@ api = ApiClient(auth_info=auth_info)
 
 # Authentification using Low level Google Service Disovery
 
-Find more in [Authentification with service discovery](./AuthentificationWithServiceDiscovery)
+Find more in [Authentification with service discovery](./Authentification-With-Service-Discovery)
