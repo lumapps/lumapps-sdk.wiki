@@ -1,6 +1,3 @@
-# Getting Started
-
-
 This quick guide will help you startyour first project using the Lumapps SDK
 
 
@@ -8,7 +5,7 @@ This quick guide will help you startyour first project using the Lumapps SDK
 
 1/ Install with pip the lumappps sdk: git+ssh://git@github.com/lumapps/lumapps-apiclient.git@clean#egg=lumapps-sdk
 
-2/ Make sure the library folder that contains "lumapps_api_client" and "lumapps_api_sdk" is included in your project
+2/ Make sure the library folder that contains "lumapps_api_client" and "lumapps_api_helpers" is included in your project
 
 
 ## Authentication using a bearer token
