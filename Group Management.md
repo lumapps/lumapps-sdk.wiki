@@ -31,7 +31,13 @@ save a feed by providing %instance_id%, %group_name%, %google_group_email%, %fee
 from lumapps_api_sdk.group import Group
 
 api = ... # previously obtained
-group=Group(api, instance="%instance_id%", name="%group_name%", group="%google_group_email%",  type= "%feed_type_id%")
+group = Group(
+    api,
+    instance="%instance_id%",
+    name="%group_name%",
+    group="%google_group_email%",
+    type="%feed_type_id%",
+)
 success, errors = group.save()
 print(success)
 

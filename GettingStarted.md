@@ -7,6 +7,7 @@ This quick guide will help you startyour first project using the Lumapps SDK
 ## Installation
 
 1/ Install with pip the lumappps sdk: git+ssh://git@github.com/lumapps/lumapps-apiclient.git@clean#egg=lumapps-sdk
+
 2/ Make sure the library folder that contains "lumapps_api_client" and "lumapps_api_sdk" is included in your project
 
 
@@ -30,6 +31,7 @@ This will generate your personal Lumapps token that will be active for 60 minute
 ```python
 
 from lumapps_api_client.lib import ApiClient
+
 token = "[MY TOKEN]"
 api = ApiClient(token=token)
 
@@ -42,9 +44,7 @@ We will display the full name of a registered user in lumapps
 ```python
 
 user_email = "[A LUMAPPS USER EMAIL]"
-usr = api.get_call(
-    'user', 'get', email=user_email)
-
-  print "Hello {}".format(usr.get("fullName",""))
+usr = api.get_call("user", "get", email=user_email)
+print("Hello {}".format(usr.get("fullName", "")))
 
 ```
