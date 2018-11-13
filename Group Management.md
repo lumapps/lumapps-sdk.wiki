@@ -1,4 +1,4 @@
-# Group creation
+# Group management
 
 
 Group in LumApps are named `Feeds` in the api and object definition.
@@ -24,14 +24,14 @@ for grp in groups:
 
 ## To create a group synced to a google group email
 
-save a feed with the following informations.
+save a feed by providing %instance_id%, %group_name%, %google_group_email%, %feed_type_id%
 
 ```python
 
 from lumapps_api_sdk.group import Group
 
 api = ... # previously obtained
-group=Group.new(api, instance="%instance_id%", name="%group_name%", group="%google_group_email%",  type= "%feed_type_id%")
+group=Group(api, instance="%instance_id%", name="%group_name%", group="%google_group_email%",  type= "%feed_type_id%")
 success, errors = group.save()
 print(success)
 
