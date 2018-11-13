@@ -1,7 +1,7 @@
 # Media creation
 
 
-See [Auth&Connect](./AuthAndConnect) for how to build a service.
+See [Auth&Connect](./Authentification%20And%20Connect) for how to build a service.
 
 ```python
 import httplib2

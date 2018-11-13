@@ -1,6 +1,3 @@
-# Group management
-
-
 Group in LumApps are named `Feeds` in the api and object definition.
 The SDK includes a helper to easily manipulate the groups 
 
@@ -21,6 +18,11 @@ for grp in groups:
 
 ```
 
+You can also filter by instance 
+
+```python
+groups = group.list(api, instance="my_instance")
+```
 
 ## To create a group synced to a google group email
 
@@ -42,4 +44,3 @@ success, errors = group.save()
 print(success)
 
 ```
-
