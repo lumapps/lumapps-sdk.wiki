@@ -3,7 +3,7 @@
 This document will help you to connect and use LumApps Apis.
 
 ### Getting started
-[Click to start a tutorial that will explain how to get started in 5 minutes](./GettingStarted)
+[Click to start a tutorial that will explain how to get started in 5 minutes](./Getting%20Started)
 
 ### Connect
 
@@ -12,7 +12,7 @@ Follow [LumApps Api documentation](https://api.lumapps.com/docs/start) for clien
 About refresh token : refresh token can be retrieve using the [Google OAuth2 Playground](https://developers.google.com/oauthplayground/)
 Look at [this howto](https://www.youtube.com/watch?v=hfWe1gPCnzc) for more detail about playground usage
 
-See [Authentication and connection](./AuthAndconnect) to start connecting
+See [Authentication and connection](./Authentification And Connect) to start connecting
 
 
 ### Discover
@@ -33,10 +33,10 @@ With the Chrome developper console , you can check request andresponse payload t
 
 ### Common use cases
 
-- [Group Creation](./GroupCreate)
+- [Group Management](./Group Management)
 - [User Profile Update](./UserProfileUpdate)
 - [Media creation](./MediaCreation)
-- [Content Creation](./contentCreate)
+- [Content Creation](./Content Management)
 - Post Creation [Soon]
 
 

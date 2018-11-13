@@ -1,4 +1,4 @@
-Obtain the api object using the authentification method explained in [Getting Started](./GettingStarted) or in [Authentication and connection](./AuthAndConnect)
+Obtain the api object using the authentification method explained in [Getting Started](./Getting Started) or in [Authentication and connection](./Authentification And Connect)
 
 
 # Content Listing
