@@ -3,14 +3,18 @@ This quick guide will help you startyour first project using the Lumapps SDK
 
 ## Installation
 
-1/ Install with pip the lumappps sdk: git+ssh://git@github.com/lumapps/lumapps-apiclient.git@clean#egg=lumapps-sdk
+1/ Install with pip the lumappps sdk:
 
-2/ Make sure the library folder that contains "lumapps_api_client" and "lumapps_api_helpers" is included in your project
+```
+pip intall git+ssh://git@github.com/lumapps/lumapps-apiclient.git@clean#egg=lumapps-sdk
+```
+
+2/ Make sure the library folder that contains "lumapps_api_client" and "lumapps_api_helpers" is included in your project.
 
 
 ## Authentication using a bearer token
 
-Lumapps supports multiple ways of authentification. They are explained [here](./Authentification%20And%20Connect)
+Lumapps supports multiple ways of authentification. They are explained [here](./Authentification-And-Connect)
 The fastest one to implement is the following:
 
 You can obtain your token by logging to your Lumapps account.
@@ -23,7 +27,7 @@ instance = instance[instance.length-2];
 fetch(window.location.origin+"/service/init?customerHost="+window.location.host+"&instanceSlug="+instance+"&slug=").then(data=>{return data.json()}).then(res => {console.log(res.token)})
 ```
 
-This will generate your personal Lumapps token that will be active for 60 minutes, and that we will use in the following steps 
+This will generate your personal Lumapps token that will be active for 60 minutes, and that we will use in the following steps
 
 ```python
 

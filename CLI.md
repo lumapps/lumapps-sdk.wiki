@@ -1,4 +1,3 @@
-
 The SDK can also be used with a CLI. Check lumapps_api_client/lib.py for more details
 
 ### Required parameter

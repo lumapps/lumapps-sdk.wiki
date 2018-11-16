@@ -3,7 +3,7 @@
 This document will help you to connect and use LumApps Apis.
 
 ### Getting started
-[Click to start a tutorial that will explain how to get started in 5 minutes](./Getting%20Started)
+[Click to start a tutorial that will explain how to get started in 5 minutes](./Getting-Started)
 
 ### Connect
 
@@ -27,19 +27,14 @@ With the Chrome developper console , you can check request andresponse payload t
 
 ### Glossary
 
-* Feed: groups
+* Feed : groups
 * Instance : site
 * Customer : plateform
 
 ### Common use cases
 
-- [Group Management](./Group%20Management)
-- [User Profile Update](./UserProfileUpdate)
-- [Media creation](./MediaCreation)
-- [Content Creation](./Content%20Management)
+- [Group Management](./Group-Management)
+- [Content Creation](./Content-Management)
+- [User Profile Update](./User-Profile-Update)
+- [Media creation](./Media-Creation)
 - Post Creation [Soon]
-
-
-
-
-

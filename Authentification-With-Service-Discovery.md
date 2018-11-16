@@ -15,7 +15,7 @@ CLIENT_ID = 'XXX.apps.googleusercontent.com'
 CLIENT_SECRET = 'YYY'
 REFRESH_TOKEN = 'ZZZ'
 
-def BuildLumAppService():
+def build_lumapps_service():
     credentials = Credentials(None, {"client_id":CLIENT_ID,
                                      "client_secret":CLIENT_SECRET,
                                      "refresh_token":REFRESH_TOKEN,
@@ -45,7 +45,7 @@ scopes = ['https://www.googleapis.com/auth/userinfo.email']
 
 email = "EMAIL_TO_USER_WITH_DELEGATION"
 
-def BuildLumAppService():
+def build_lumapps_service():
     credentials = service_account.Credentials.from_service_account_info(json.load(open('service-account.json')))
     credentials = credentials.with_scopes(scopes)
     credentials = credentials.with_subject(email)  # create delegation
@@ -60,7 +60,7 @@ def BuildLumAppService():
 
 # Service account without delegation
 
-Ask LumApps Lab to register you service account client id on your customer. This allow the client id to retrieve acces token for any user on your platform.
+Ask LumApps Lab to register your service account `clientId` on your customer. This allow the service account to retrieve access token for any user on your LumApps platform.
 
 
 ```python
@@ -72,10 +72,10 @@ from google.oauth2 import service_account
 
 scopes = ['https://www.googleapis.com/auth/userinfo.email']
 
-def BuildLumAppService():
+def build_lumapps_service():
     credentials = service_account.Credentials.from_service_account_info(json.load(open('service-account.json')))
     credentials = credentials.with_scopes(_api_scopes)
-    credentials = credentials.with_subject(email)  # create delegation
+    #no delegation required
 
     service = build('lumsites', 'v1',
                     credentials=credentials,
