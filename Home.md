@@ -3,7 +3,7 @@
 This document will help you to connect and use LumApps Apis.
 
 ### Getting started
-[Click to start a tutorial that will explain how to get started in 5 minutes](./Getting-Started)
+[Click to start a tutorial that will explain how to get started in 5 minutes](https://github.com/lumapps/lumapps-sdk/)
 
 ### Connect
 
