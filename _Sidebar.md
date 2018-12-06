@@ -1,7 +1,7 @@
 
 [Home](Home)
 
-- [Getting Started](https://github.com/lumapps/lumapps-sdk/)
+- [Getting Started](https://github.com/lumapps/lumapps-sdk/#getting-started)
 - [CLI](CLI)
 
 Use Cases
