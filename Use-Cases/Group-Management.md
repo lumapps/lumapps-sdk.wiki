@@ -38,7 +38,7 @@ group = Group(
     instance="%instance_id%",
     name="%group_name%",
     group="%google_group_email%",
-    type="%feed_type_id%",
+    feed_type="%feed_type_id%",
 )
 success, errors = group.save()
 print(success)
