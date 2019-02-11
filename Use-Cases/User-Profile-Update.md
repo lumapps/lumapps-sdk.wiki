@@ -4,14 +4,14 @@
 
 ```python
 body = {
-            "instanceId": xxx, 
-            "lang": "en", # adapt 
-            "type": ["user_directory"],
-            "excludeType": ["community", "custom", "custom_list", "image_gallery", "menu", "news", "news_list", "page", "post"],
-            "action": "CUSTOM_EDIT"}
-        user_directories = api.get_call(
-            "content", "list", body=body, fields="cursor,items(template/components,uid)"
-        )
+    "instanceId": xxx, 
+    "lang": "en", # adapt 
+    "type": ["user_directory"],
+    "excludeType": ["community", "custom", "custom_list", "image_gallery", "menu", "news", "news_list", "page", "post"],
+    "action": "CUSTOM_EDIT"}
+
+user_directories = api.get_call(
+    "content", "list", body=body, fields="cursor,items(template/components,uid)")
 
 ```
 Each user directory has a list of fields define in `user_directory.template.components`. 
