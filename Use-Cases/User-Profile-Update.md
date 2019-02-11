@@ -1,6 +1,6 @@
 # User profile update
 
-## get user Directory configuration
+## Get user Directory configuration
 
 ```python
 body = {
