@@ -1,6 +1,25 @@
 # User profile update
 
+
+
+## get userDirectory configuration
+```python
+body = {
+            "instanceId": xxx, 
+            "lang": "en", # adapt 
+            "type": ["user_directory"],
+            "excludeType": ["community", "custom", "custom_list", "image_gallery", "menu", "news", "news_list", "page", "post"],
+            "action": "CUSTOM_EDIT"}
+        custom_profiles = api.get_call(
+            "content", "list", body=body, fields="cursor,items(template/components,uid)"
+        )
+```
+
+
+
+
 See [Auth&Connect](./Authentification%20And%20Connect) for how to build a service.
+
 
 
 ```python
