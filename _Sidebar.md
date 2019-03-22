@@ -15,7 +15,7 @@ Use Cases
 
 Tutorials
 
-- [Content](Content-manipulation-tutorial)
+- [Content from template](Content-manipulation-tutorial)
 
 Authentication
 
