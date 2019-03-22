@@ -12,7 +12,7 @@ https://your_instance/content/edit/6677628373958656?isTemplate=true
 
 Here our template id is ``6677628373958656``
 
-<img src="https://i.ibb.co/KmzVdW3/template.png" width=700, height=400>
+<img src="https://i.ibb.co/KmzVdW3/template.png" width=400, height=400>
 
 This example as 2 rows with each one containing 2 columns.
 
@@ -175,7 +175,7 @@ if(content.get['status'] == 'LIVE'):
 
 
 ## Result
-<img src="https://i.ibb.co/xsjZ3rx/content.png" width=800, height=400>
+<img src="https://i.ibb.co/xsjZ3rx/content.png" width=400, height=400>
 
 
 ```python
