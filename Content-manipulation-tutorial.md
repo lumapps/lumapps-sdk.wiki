@@ -145,7 +145,7 @@ grp_id
 
 
 
-
+[In]:
 ```python
 BASE_CONTENT = {
     "type": "custom",
@@ -170,7 +170,8 @@ content = client.get_call("content", "save", body=content)
 if(content.get['status'] == 'LIVE'):
     print("Done")
 
-[Out]```
+```
+[Out]:
 
     Done
 
