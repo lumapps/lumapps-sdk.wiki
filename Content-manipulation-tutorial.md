@@ -50,7 +50,7 @@ or
 
 So for instance if I want all the widgets of the `first row` and `second column` I do:
 
-
+[In]:
 ```python
 first_row_second_column = template_copy['components'][0]['cells'][1]['components']
 
@@ -58,7 +58,7 @@ first_row_second_column = template_copy['components'][0]['cells'][1]['components
 for widget in first_row_second_column:
     print(widget['widgetType'])
 ```
-
+[Out]:
     html
     user
     content-list
@@ -73,11 +73,11 @@ Now that we have the content and know how it is layed out, replacing it should b
 
 The content for an `html` is in the properties of each widget and it's a dictionnary with keys that are the language.
 
-
+[In]:
 ```python
 first_row_second_column[0]['properties']['content']
 ```
-
+[Out]:
 
 
 
@@ -87,11 +87,11 @@ first_row_second_column[0]['properties']['content']
 
 Whereas the content for a `user_list` is a list of ids and its under the userIds key
 
-
+[In]:
 ```python
 first_row_second_column[1]['properties']['usersIds']
 ```
-
+[Out]:
 
 
 
@@ -101,11 +101,11 @@ first_row_second_column[1]['properties']['usersIds']
 
 Another case is the content for a `content list` is a list of ids and its under the contents key
 
-
+[In]:
 ```python
 first_row_second_column[2]['properties']['contents']
 ```
-
+[Out]:
 
 
 
@@ -128,7 +128,7 @@ The last step is to save the actual content, so we have to create the basic obje
 
 The only annoying step before is to get the ids of the feeds we restrict this content to. This is required by the API. 
 
-
+[In]:
 ```python
 instance = "{your_instance_id}"
 customer = "{your_customer_id}" 
@@ -137,13 +137,14 @@ group_name="ALL"
 grp_id=client.get_call("feed", "search", body={"query": group_name, "instance": instance})[0]['id']
 grp_id
 ```
-
+[Out]:
 
 
 
      '5670405876482048'
 
 
+Let save it
 
 [In]:
 ```python
