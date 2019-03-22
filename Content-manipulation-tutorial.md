@@ -141,7 +141,7 @@ grp_id
 
 
 
-    [Out] '5670405876482048'
+     '5670405876482048'
 
 
 
@@ -169,7 +169,8 @@ content['slug']['fr'] = "my-custom-content-mdrr" # Modify it
 content = client.get_call("content", "save", body=content)
 if(content.get['status'] == 'LIVE'):
     print("Done")
-```
+
+[Out]```
 
     Done
 
