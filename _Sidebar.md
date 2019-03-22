@@ -13,6 +13,10 @@ Use Cases
 - [User Management](User-Management)
 - [User Profile Update](User-Profile-Update)
 
+Tutorials
+
+- [Content](Content-manipulation-tutorial)
+
 Authentication
 
 - [With the sdk](Authentification-And-Connect)
