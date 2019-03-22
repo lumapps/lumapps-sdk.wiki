@@ -57,9 +57,8 @@ first_row_second_column = template_copy['components'][0]['cells'][1]['components
 # Print the type of the widgets in that column
 for widget in first_row_second_column:
     print(widget['widgetType'])
-
-Output is
 ```
+Which output is
 
     html
     user
