@@ -59,6 +59,7 @@ for widget in first_row_second_column:
     print(widget['widgetType'])
 ```
 [Out]:
+
     html
     user
     content-list
