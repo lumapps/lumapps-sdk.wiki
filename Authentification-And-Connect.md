@@ -14,7 +14,9 @@ auth_info = {
 "CLIENT_ID" = 'XXX.apps.googleusercontent.com',
 "CLIENT_SECRET" = 'YYY',
 "REFRESH_TOKEN" = 'ZZZ'
-}
+} 
+# or
+auth_info = "service_account.json content"
 
 api = ApiClient(auth_info=auth_info)
 
