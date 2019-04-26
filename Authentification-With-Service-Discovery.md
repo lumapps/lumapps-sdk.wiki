@@ -80,7 +80,7 @@ def build_lumapps_service():
     service = build('lumsites', 'v1',
                     credentials=credentials,
                     discoveryServiceUrl='https://lumsites.appspot.com/_ah/api/discovery/v1/apis/lumsites/v1/rest')
-    resp = service.user().getToken(customerId=CUSTOMER_ID, email"user@email.com")
+    resp = service.user().getToken(customerId=CUSTOMER_ID, email="user@email.com")
 
 
     # use the token
