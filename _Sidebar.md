@@ -13,6 +13,11 @@ Use Cases
 - [User Management](User-Management)
 - [User Profile Update](User-Profile-Update)
 
+Snippets
+
+- [Media](Use-Media)
+
+
 Tutorials
 
 - [Content from template](Content-manipulation-tutorial)
