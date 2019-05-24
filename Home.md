@@ -19,7 +19,8 @@ See [Authentication and connection](./Authentification%20And%20Connect) to start
 
 The front application use the api, every operation performed by the front can be done using the api.
 
-To get get the current instance or customer id, type '?' on the front application. THese will open a pop up with current page context.
+To get get the current **instance** or **customer id**, type '?' on the front application. 
+These will open a pop up with current page context.
 
 The [api explorer](https://lumsites.appspot.com/_ah/api/explorer) can be use to test api.
 
