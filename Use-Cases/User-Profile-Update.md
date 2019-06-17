@@ -2,6 +2,8 @@
 
 ## Get user Directory configuration
 
+Get a list of user directory modules.
+
 ```python
 body = {
     "instanceId": xxx, 
@@ -14,7 +16,8 @@ user_directories = api.get_call(
     "content", "list", body=body, fields="cursor,items(template/components,uid)")
 
 ```
-Each user directory has a list of fields define in `user_directory.template.components`. 
+
+Each user directory module has a list of fields define in `template.components` and an `id` user later as USER_DIRECTORY_ID.
 
 
 
