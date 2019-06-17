@@ -17,7 +17,7 @@ user_directories = api.get_call(
 
 ```
 
-Each user directory module has a list of fields define in `template.components` and an `id` user later as USER_DIRECTORY_ID.
+Each user directory module has a list of fields define in `template.components` and an `id` use later as USER_DIRECTORY_ID.
 
 
 
