@@ -1,5 +1,5 @@
 
-# Content Listing
+# Content listing
 The `lang` parameter is mandatory for this call.
 You can add filters [apidoc](https://api.lumapps.com/docs/output/_schemas/servercontentcontentmessagescontentlistrequest)
 

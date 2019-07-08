@@ -13,6 +13,8 @@ Use Cases
 - [User Management](User-Management)
 - [User Profile Update](User-Profile-Update)
 
+- [Metadata](Metadata)
+
 Snippets
 
 - [Media](Use-Media)
