@@ -1,5 +1,5 @@
 This method uses "google-oauth" and "google-api-python-client" libraries for authentication
-NB: you can refere to [google-auth](https://google-auth.readthedocs.io/en/latest/) documentation for extend auth capabilities.
+NB: see [google-auth](https://google-auth.readthedocs.io/en/latest/) documentation for extend auth capabilities.
 
 # WebAuth
 

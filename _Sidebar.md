@@ -24,5 +24,5 @@ Tutorials
 
 Authentication
 
-- [With the sdk](Authentification-And-Connect)
-- [With low level Service-Discovery](Authentification-With-Service-Discovery)
+- [With the sdk](Authentication-And-Connect)
+- [With low level Service-Discovery](Authentication-With-Service-Discovery)

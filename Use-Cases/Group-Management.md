@@ -4,7 +4,7 @@ The SDK includes a helper to easily manipulate the groups
 
 ## To list all the feeds of your Lumapps plateform
 
-Obtain the api object using the authentification method explained in [Getting Started](./Getting%20Started) or in [Authentication and connection](./Authentification%20And%20Connect)
+Obtain the api object using the Authentication method explained in [Getting Started](./Getting%20Started) or in [Authentication and connection](./Authentication%20And%20Connect)
 
 ```python
 

@@ -14,7 +14,7 @@ auth_info = {
 "CLIENT_ID" = 'XXX.apps.googleusercontent.com',
 "CLIENT_SECRET" = 'YYY',
 "REFRESH_TOKEN" = 'ZZZ'
-} 
+}
 # or
 auth_info = "service_account.json content"
 
@@ -22,6 +22,6 @@ api = ApiClient(auth_info=auth_info)
 
 ```
 
-# Authentification using Low level Google Service Disovery
+# Authentication using Low level Google Service Disovery
 
-Find more in [Authentification with service discovery](./Authentification-With-Service-Discovery)
+Find more in [Authentication with service discovery](./Authentication-With-Service-Discovery)
