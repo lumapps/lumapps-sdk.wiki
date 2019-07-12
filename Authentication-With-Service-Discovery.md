@@ -1,9 +1,10 @@
-This method uses "google-oauth" and "google-api-python-client" libraries for authentication
-NB: see [google-auth](https://google-auth.readthedocs.io/en/latest/) documentation for extend auth capabilities.
+This methods use `google-oauth` and `google-api-python-client` libraries for authentication.
+
+*see [google-auth](https://google-auth.readthedocs.io/en/latest/) documentation for extend auth capabilities*
 
 # WebAuth
 
-You need a refresh token in order to use this method.
+You need a refresh token in order to use this method. It can be retrieve by building a web app and setup an login process, or by using the [oauthplayground](https://developers.google.com/oauthplayground/)
 
 
 ```python
@@ -33,7 +34,7 @@ def build_lumapps_service():
 
 # Service account with delegation
 
-Service account must have domain wild delegation to use this method.
+Service account must have domain wide delegation to use this method.
 
 
 ```python

@@ -1,14 +1,14 @@
 # Getting the credentials
 
 
-Follow step 1 in [LumApps Api documentation](https://api.lumapps.com/docs/start) for clientID authorisation on LumApps
+Follow step 1 in [LumApps Api documentation](https://api.lumapps.com/docs/start) for clientID authorization on LumApps
 
 
 # Authentication using the Lumapps API Client with a refresh token
 
 
 ```python
-from lumapps_api_client.lib import ApiClient
+from lumapps.client import ApiClient
 
 auth_info = {
 "CLIENT_ID" = 'XXX.apps.googleusercontent.com',
@@ -16,7 +16,7 @@ auth_info = {
 "REFRESH_TOKEN" = 'ZZZ'
 }
 # or
-auth_info = "service_account.json content"
+auth_info = "a service_account.json content"
 
 api = ApiClient(auth_info=auth_info)
 
