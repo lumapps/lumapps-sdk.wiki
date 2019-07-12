@@ -1,46 +1,97 @@
 Group in LumApps are named `Feeds` in the api and object definition.
-The SDK includes a helper to easily manipulate the groups 
 
+## List
+Groups can be defined at platform or instance level.
 
-## To list all the feeds of your Lumapps plateform
-
-Obtain the api object using the Authentication method explained in [Getting Started](./Getting%20Started) or in [Authentication and connection](./Authentication%20And%20Connect)
-
+Get the list of group
 ```python
+api.iter_call('feed', 'list') # platform and instances
 
-from lumapps_api_sdk import group
-
-api = ... # previously obtained
-groups = group.list(api)
-
-for grp in groups:
-    print(grp)
-
+api.iter_call('feed', 'list', instance="1234") # one instance
 ```
 
-You can also filter by instance 
+Groups have a `type`, get details with
+```python
+api.iter_call('feedtype', 'list') # platform only
+
+api.iter_call('feedtype', 'list', instance="12345") # one one instance
+```
+*Note: the ̀`iter_call` method manage the pagination for you. It returns an python [iterator](https://docs.python.org/3/glossary.html#term-iterator).
+
+## Create a group synced with a existing google or microsoft group
+
+You first need to know the identity provider configuration:
 
 ```python
-groups = group.list(api, instance="my_instance")
+idps = api.get_call('customer', 'identityprovider', 'list')
+
+"""
+{"items": [
+    {
+    "name": "customName",
+    "domain": "mydomain.net",
+    "id": "a913b61f-09ed-4e97-b3ec-cbbf714fe10e",
+    "type": "google|microsoft|mail|okta",
+    "customerKey": "123456789",
+    "nbUsers": 42,
+    ...
+},
+...
+]}
+
+"""
 ```
-
-## To create a group synced to a google group email
-
-save a feed by providing %instance_id%, %group_name%, %google_group_email%, %feed_type_id%
+Then create a feed:
 
 ```python
+feed = {
+    "customer": "123456789",
+    "name": "Display name",
+    "groups": [
+        {
+        "identityProvider": "a913b61f-09ed-4e97-b3ec-cbbf714fe10e",
+        "group": "the google email of the group",
+        }
+    ],
+    "functionalInnerId": "any, for external use only",
+    "type": "12345678", # feed type
+    }
+}
+new_group = api.get_call('feed', 'save', body=group)
+```
 
-from lumapps_api_sdk.group import Group
+Notes:
+- you can add one group per identity provider. If you try to add more than one group per idp, the last one will be preserved.
+- the group email should exist, in the other case the api will return an error.
+- only `google` and `microsoft` idp supports the group synchronization.
+- members are retrieved asynchronously by the server, you may need to wait before doing a member list request to have the full list of members.
+-
+To get the members of one or many feed, use the user/list endpoint with the feed id in the `feeds` filter.
 
-api = ... # previously obtained
-group = Group(
-    api,
-    instance="%instance_id%",
-    name="%group_name%",
-    group="%google_group_email%",
-    feed_type="%feed_type_id%",
-)
-success, errors = group.save()
-print(success)
+```python
+feed_members = api.get_call('user', 'list', feeds=['1345'])
 
 ```
+## Add members to a group
+
+```python
+body = {
+    "feed": "1234",
+    "addedUsers":
+        [
+            "user_email_to add",
+            ...
+        ],
+    "removedUsers":
+        [
+            "user_email_to remove",
+            ...
+        ]}
+}
+
+api.get_call('feed', 'subscribers', 'save', body=body)
+```
+
+
+
+
