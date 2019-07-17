@@ -10,28 +10,27 @@ Obtain the api object using the Authentication method explained in [Getting Star
 from lumapps_api_sdk import user
 
 api = ... # previously obtained
-users = user.list(api)
+users = api.get_call("user", "list")
 
-for usr_dict, usr_obj in users:
-    print(usr_obj.uid)
+for user in users:
+    print(user.get("uid))
 
 ```
 
 ## To create a user
 
-save a user by providing %email%, %first_name%, %last_name%
+Save a user by providing %email%, %first_name%, %last_name%
 
 ```python
 
-from lumapps_api_sdk.user import User
-
 api = ... # previously obtained
-usr = User(
-    api,
-    email="%email%",
-    representation ={"firstName":"%first_name%","lastName":"%lastName%"},
-)
-success, errors = usr.save()
-print(success)
+user ={
+    "email": %email%,
+    "firstName": %first_name%,
+    "lastName": %last_name%
+}
+saved_user = api.get_call("user", "save", body=user)
+saved_user_id, saved_user_name = saved_user.get("id"), saved_user.get("fullName")
+print("User {} [{}] saved".format(saved_user_name, saved_user_id))
 
 ```
