@@ -19,7 +19,7 @@ See [Authentication and connection](./Authentication%20And%20Connect) to start c
 
 The front application use the api, every operation performed by the front can be done using the api.
 
-To get get the current **instance** or **customer id**, type '?' on the front application. 
+To get get the current **instance** or **customer id**, type '?' on the front application.
 These will open a pop up with current page context.
 
 The [api explorer](https://lumsites.appspot.com/_ah/api/explorer) can be use to test api.
@@ -35,6 +35,7 @@ With the Chrome developper console , you can check request andresponse payload t
 ### Common use cases
 
 - [Group Management](./Group-Management)
+- [Role Management](./Role-Management)
 - [Content Creation](./Content-Management)
 - [User Profile Update](./User-Profile-Update)
 - [Media creation](./Media-Creation)
