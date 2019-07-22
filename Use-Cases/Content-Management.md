@@ -116,11 +116,11 @@ Specific configuration goes in `properties`. Ex for an html widget:
     "uuid": "ca2bd99c-...",
     "properties": {
         "id": "identifier set in front > style > advance",
-        "class": "class set in front >style > advance",
+        "class": "class set in front > style > advance",
         "content":
             {
-            "fr": "<p>Texte html balisé</p>",
-            "en": "<p>Html text</p>" },
+            "fr": "<p>Contenu html en francais</p>",
+            "en": "<p>Html text in english </p>" },
     }
 }
 ```
