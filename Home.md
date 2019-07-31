@@ -1,4 +1,4 @@
-# Lumapps-sdk wiki
+# LumApps-sdk wiki
 
 This document will help you to connect and use LumApps Apis.
 
