@@ -78,3 +78,44 @@ print(metadata_values)
   }
 ]
 ```
+
+## Metadata Sorting
+
+The `sortOrder` property  store a relative position of the element in the list.
+
+To reorder a list, you have to save each element with in the `sortOrder` property the value of the **new index** (the one in the new list).
+
+The initial list
+
+    'element': 'A', sortOrder: -5
+    'element': 'B', sortOrder: -4
+    'element': 'C', sortOrder: -3
+    'element': 'D', sortOrder: -2
+    'element': 'E', sortOrder: -1
+    'element': 'F', sortOrder: 1
+    'element': 'G', sortOrder: 2
+
+
+Reorder my list
+
+    'element': 'G', sortOrder: 2
+    'element': 'F', sortOrder: 1
+    'element': 'E', sortOrder: -1
+    'element': 'D', sortOrder: -2
+    'element': 'C', sortOrder: -3
+    'element': 'B', sortOrder: -4
+    'element': 'A', sortOrder: -5
+
+Update indexes
+
+    'element': 'G', sortOrder: 1
+    'element': 'F', sortOrder: 2
+    'element': 'E', sortOrder: 3
+    'element': 'D', sortOrder: 4
+    'element': 'C', sortOrder: 5
+    'element': 'B', sortOrder: 6
+    'element': 'A', sortOrder: 7
+
+save each element,
+**and wait a few seconds (4-5) between 2 saves**
+
