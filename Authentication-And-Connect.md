@@ -11,9 +11,9 @@ Follow step 1 in [LumApps Api documentation](https://api.lumapps.com/docs/start)
 from lumapps.client import ApiClient
 
 auth_info = {
-"CLIENT_ID" = 'XXX.apps.googleusercontent.com',
-"CLIENT_SECRET" = 'YYY',
-"REFRESH_TOKEN" = 'ZZZ'
+"CLIENT_ID": 'XXX.apps.googleusercontent.com',
+"CLIENT_SECRET": 'YYY',
+"REFRESH_TOKEN": 'ZZZ'
 }
 # or
 auth_info = "a service_account.json content"
