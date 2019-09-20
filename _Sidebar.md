@@ -13,6 +13,7 @@ Use Cases
 - [Group Management](Group-Management)
 - [User Management](User-Management)
 - [User Profile Update](User-Profile-Update)
+- [Get User through directory field filter](Get-User-through-directory-field-filter)
 
 - [Metadata](Metadata)
 
