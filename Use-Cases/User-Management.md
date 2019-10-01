@@ -27,7 +27,8 @@ api = ... # previously obtained
 user ={
     "email": %email%,
     "firstName": %first_name%,
-    "lastName": %last_name%
+    "lastName": %last_name%,
+    "accountType": "<external|google|microsoft>"
 }
 saved_user = api.get_call("user", "save", body=user)
 saved_user_id, saved_user_name = saved_user.get("id"), saved_user.get("fullName")
