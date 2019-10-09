@@ -18,6 +18,19 @@ api.iter_call('feedtype', 'list', instance="12345") # one one instance
 ```
 *Note: the ̀`iter_call` method manage the pagination for you. It returns an python [iterator](https://docs.python.org/3/glossary.html#term-iterator).
 
+## Create a group
+
+```python
+feed = {
+    "customer": "123456789",
+    "name": "Display name",
+    "functionalInnerId": "any, for external use only",
+    "type": "12345678", # feed type
+    }
+}
+new_group = api.get_call('feed', 'save', body=group)
+```
+
 ## Create a group synced with a existing google or microsoft group
 
 You first need to know the identity provider configuration:
