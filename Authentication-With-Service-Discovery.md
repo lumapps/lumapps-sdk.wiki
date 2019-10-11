@@ -74,22 +74,24 @@ from google.oauth2 import service_account
 scopes = ['https://www.googleapis.com/auth/userinfo.email']
 
 def build_lumapps_service():
+    # A / create credential with the service account only
     credentials = service_account.Credentials.from_service_account_info(json.load(open('service-account.json')))
     credentials = credentials.with_scopes(_api_scopes)
-    #no delegation required
 
+    # B / connect to lumapps and ask the user/getToken url
     service = build('lumsites', 'v1',
                     credentials=credentials,
                     discoveryServiceUrl='https://lumsites.appspot.com/_ah/api/discovery/v1/apis/lumsites/v1/rest')
     resp = service.user().getToken(customerId=CUSTOMER_ID, email="user@email.com")
+    # resp contains the "accessToken"
 
-
-    # use the token
+    # C / next calls use only the nuser token 
     user_credentials = Credentials(resp['accessToken'])
-
     user_service = build('lumsites', 'v1',
                     credentials=user_credentials,
                     discoveryServiceUrl='https://lumsites.appspot.com/_ah/api/discovery/v1/apis/lumsites/v1/rest')
+
+    # ex user_service.user().get() will return the user profile
     return user_service
 
 ```
