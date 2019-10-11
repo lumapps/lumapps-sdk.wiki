@@ -76,7 +76,7 @@ scopes = ['https://www.googleapis.com/auth/userinfo.email']
 def build_lumapps_service():
     # A / create credential with the service account only
     credentials = service_account.Credentials.from_service_account_info(json.load(open('service-account.json')))
-    credentials = credentials.with_scopes(_api_scopes)
+    credentials = credentials.with_scopes(scopes)
 
     # B / connect to lumapps and ask the user/getToken url
     service = build('lumsites', 'v1',
