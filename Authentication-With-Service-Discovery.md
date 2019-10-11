@@ -93,6 +93,10 @@ def build_lumapps_service():
                     discoveryServiceUrl='https://lumsites.appspot.com/_ah/api/discovery/v1/apis/lumsites/v1/rest')
 
     # ex user_service.user().get() will return the user profile
+    # it's also possible to use a direct GET call to https://lumsites.appspot.com/_ah/api/lumsites/v1/user/get
+    # using the token in the "Autorization" header
+
+    
     return user_service
 
 ```
