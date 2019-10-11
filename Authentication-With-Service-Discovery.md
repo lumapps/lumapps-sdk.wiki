@@ -1,7 +1,8 @@
 This methods use `google-oauth` and `google-api-python-client` libraries for authentication.
 
 *see [google-auth](https://google-auth.readthedocs.io/en/latest/) documentation for extend auth capabilities*
-*see google documentatoin [Using OAuth 2.0 to Access Google APIs](https://developers.google.com/identity/protocols/OAuth2) for resource in other languages.
+
+*see google documentatoin [Using OAuth 2.0 to Access Google APIs](https://developers.google.com/identity/protocols/OAuth2) for resource in other languages*
 
 # WebAuth
 
