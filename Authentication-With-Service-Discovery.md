@@ -49,10 +49,14 @@ scopes = ['https://www.googleapis.com/auth/userinfo.email']
 email = "EMAIL_TO_USER_WITH_DELEGATION"
 
 def build_lumapps_service():
+    # A / create credential with the service account
     credentials = service_account.Credentials.from_service_account_info(json.load(open('service-account.json')))
     credentials = credentials.with_scopes(scopes)
-    credentials = credentials.with_subject(email)  # create delegation
+    
+    # B/ add deletation
+    credentials = credentials.with_subject(email) 
 
+    # C/ build the service
     service = build('lumsites', 'v1',
                     credentials=credentials,
                     discoveryServiceUrl='https://lumsites.appspot.com/_ah/api/discovery/v1/apis/lumsites/v1/rest')
@@ -87,7 +91,7 @@ def build_lumapps_service():
     resp = service.user().getToken(customerId=CUSTOMER_ID, email="user@email.com")
     # resp contains the "accessToken"
 
-    # C / next calls use only the nuser token 
+    # C / next calls use only the user token 
     user_credentials = Credentials(resp['accessToken'])
     user_service = build('lumsites', 'v1',
                     credentials=user_credentials,
