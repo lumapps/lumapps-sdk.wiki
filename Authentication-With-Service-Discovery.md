@@ -36,7 +36,7 @@ def build_lumapps_service():
 
 # Service account with delegation
 
-Service account must have domain wide delegation to use this method.
+Service account must have [domain wide delegation](https://developers.google.com/admin-sdk/directory/v1/guides/delegation) to use this method.
 
 
 ```python
