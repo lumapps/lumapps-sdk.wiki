@@ -4,7 +4,7 @@ This methods use `google-oauth` and `google-api-python-client` libraries for aut
 
 *see google documentation [Using OAuth 2.0 to Access Google APIs](https://developers.google.com/identity/protocols/OAuth2) for resource in other languages*
 
-*check your customer installation: if you're not in sites.lumapps.com, replace in api user 'sites.appspot.com' with the domain you can see in the url address of your LumApps. eg: "sites-ms.lumapps.com" 
+*check your customer installation: if you're not in sites.lumapps.com, replace in api user 'sites.appspot.com' with the domain you can see in the url address of your LumApps. eg: "sites-ms.lumapps.com"*
 
 # WebAuth
 
