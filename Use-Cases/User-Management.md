@@ -7,8 +7,6 @@ Obtain the api object using the Authentication method explained in [Getting Star
 
 ```python
 
-from lumapps_api_sdk import user
-
 api = ... # previously obtained
 users = api.get_call("user", "list")
 
