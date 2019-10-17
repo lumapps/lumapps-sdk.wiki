@@ -27,7 +27,7 @@ Keep in mind that the token expire after 1 hour so you will have to refresh it.
 
 ```python
 import copy
-from lumapps.client import ApiClient
+from lumapps.api import ApiClient
 
 client = ApiClient(token="{your_token}")
 
