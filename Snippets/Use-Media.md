@@ -6,7 +6,7 @@
 
 ```python
 #Python2.7
-from lumapps.client import ApiClient
+from lumapps.api import ApiClient
 import json 
 
 token = "token here"
