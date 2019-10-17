@@ -8,7 +8,7 @@ Follow step 1 in [LumApps Api documentation](https://api.lumapps.com/docs/start)
 
 
 ```python
-from lumapps.client import ApiClient
+from lumapps.api import ApiClient
 
 auth_info = {
 "CLIENT_ID": 'XXX.apps.googleusercontent.com',
