@@ -1,4 +1,4 @@
-# Pagination concept
+# Pagination
 
 `list` or `search` api use pagination.
 
