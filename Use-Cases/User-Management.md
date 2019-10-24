@@ -4,7 +4,7 @@ Obtain the `apiclient̀` object using the Authentication method explained in [Ge
 
 ## List all the users of your Lumapps plateform
 
-`api '/user/list'`
+`api '/user/list'` (use [pagination](../Concepts#pagination))
 
 
 ```python
@@ -12,8 +12,8 @@ users = api_client.get_call("user", "list")
 
 for user in users:
     print(user.get("uid))
-
 ```
+
 
 ## Create a user
 
