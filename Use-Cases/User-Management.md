@@ -19,7 +19,7 @@ for user in users:
 
 Save a user by providing %email%, %first_name%, %last_name%
 
-`api '/user/save'`, minimal payload : `email` , `firstName`, `lastName`
+`api '/user/save'`, minimal payload : `email` , `firstName`, `lastName`, and `accountType` (must be 'external')
 
 
 ```python
