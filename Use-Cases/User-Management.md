@@ -1,10 +1,10 @@
 
-Obtain the `apiclient̀` object using the Authentication method explained in [Getting Started](../Getting%20Started) or in [Authentication and connection](../Authentication%20And%20Connect)
+Obtain the `apiclient̀` object using the Authentication method explained in [Getting Started](./Getting%20Started) or in [Authentication and connection](./Authentication%20And%20Connect)
 
 
 ## List all the users of your Lumapps plateform
 
-`api '/user/list'` (use [pagination](../Concepts#pagination))
+`api '/user/list'` (use [pagination](./Concepts#pagination))
 
 
 ```python
