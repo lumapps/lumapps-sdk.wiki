@@ -134,7 +134,7 @@ Warning:
 
 { 
     [...]
-    "email": me@customer.com,
+    "email": "me@customer.com",
     "customProfile" : {
         "b72127e4-867a-4aba-a843-70c11dc599ef": "00 11 22 33 44 55 66"
     }
