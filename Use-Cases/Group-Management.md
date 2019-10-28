@@ -101,7 +101,7 @@ To get the members of one or many feed, use the user/list endpoint with the feed
 feed_members = api.get_call('user', 'list', feeds=['1345'])
 
 ```
-## Add members to a group
+## update members of a group
 
 ```python
 body = {
