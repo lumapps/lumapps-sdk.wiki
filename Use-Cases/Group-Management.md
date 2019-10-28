@@ -32,8 +32,8 @@ new_group = api.get_call('feed', 'save', body=group)
 ```
 ## Delete a group
 
-```
-user feed/delete with the feed ui
+```python
+# user feed/delete with the feed ui
 
 api.get_call('feed', 'delete', uid=feedUid)
 ```
