@@ -1,6 +1,6 @@
 # User profile update
 
-Profile fields are defined in a `User Directory` and populate trough the user `customProfile`
+Profile fields are defined in a `User Directory` and populate through the user `customProfile`
 
 ## Get user Directory configuration
 
