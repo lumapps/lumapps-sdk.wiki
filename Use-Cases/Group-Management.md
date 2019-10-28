@@ -30,6 +30,16 @@ feed = {
 }
 new_group = api.get_call('feed', 'save', body=group)
 ```
+## Update a group
+
+```python
+group = api.get_call('feed', 'get', uid=feedUid)
+
+# change group name then save
+
+group = api.get_call('feed', 'save', body=group)
+
+```
 ## Delete a group
 
 ```python
