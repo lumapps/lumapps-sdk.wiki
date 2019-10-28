@@ -30,7 +30,13 @@ feed = {
 }
 new_group = api.get_call('feed', 'save', body=group)
 ```
+## Delete a group
 
+```
+user feed/delete with the feed ui
+
+api.get_call('feed', 'delete', uid=feedUid)
+```
 ## Create a group synced with a existing google or microsoft group
 
 You first need to know the identity provider configuration:
