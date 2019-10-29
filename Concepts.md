@@ -17,3 +17,13 @@ while more:
     more = resp.more
     cursor = resp.cursor
 ```
+
+# Common parameters
+
+- `customer` or `customerId`: a customer id.
+- `instance` or `instanceId`: a instance id.
+- `maxResult`: see Pagination.
+- `cursor`: see Pagination.
+- `more`: see Pagination.
+`fields`: some api allow to specify which fields should be returned in the response. It may be useful to reduce response size - for big list call.
+- `callId`: used only by the front application, ignore it.
