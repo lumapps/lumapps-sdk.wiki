@@ -1,4 +1,5 @@
 
+
 # Content listing
 The `lang` parameter is mandatory for this call.
 You can add filters [apidoc](https://api.lumapps.com/docs/output/_schemas/servercontentcontentmessagescontentlistrequest)
@@ -9,10 +10,12 @@ contents = api.get_call("content", "list", body={"lang":"en"})
 
 # Content details
 
+This call is designed for content view
+
 ```python
 content = api.get_call("content", "get", uid="5386179638984704")
 ```
-
+NB: content.uid= content.id
 
 # Content update
 
@@ -28,8 +31,10 @@ Note: the version number is used to lock ressource. You have to put the last ver
 # Content creation
 
 
-The simplest way to create content is to use an existing template. This template could carry all design configuration.
+The simplest way to create content is to use an existing template. This template will define all design configuration.
+
 ```python
+
 base_template = api.get_call("template", "get", uid="123456789")
 # note : it's possible to use a content as well.
 
@@ -38,20 +43,19 @@ new_content = {"type": "page",
                "customContentType": base_template["customContentType"],
                "customer": base_template["customer"],
                "instance": base_template["instance"],
-               "feedKeys": base_template["feedKeys"],
+               "feedKeys": base_template["feedKeys"], # visibleBy
                "publicationDate": base_template[publicationDate],
                "title": {"en": "created content from api"},
-               "slug": {"en": "create-content-from-api"}, # WARNING : unique
-               "metadata": [], # if any
+               "slug": {"en": "create-content-from-api"}, # WARNING : should be unique per instance
+               "metadata": [], # if any, provide metadata valu uid
            }
 
-# customize content, widget, ...
-
 new_content_saved = api.get_call("content","save",body=new_content)
+
 ```
 
 ---
-# Objects
+# Objects explanation
 
 ## Content
 
@@ -99,6 +103,9 @@ The `template` property contains the whole page structure. Widgets are directly 
 You should iterate over all the structure to find the correct widget to update.
 
 ## Widget
+
+Widget are placed in the `content.template` tree.
+
 Widget can be identified by their uuid
 ```json
 {
@@ -108,19 +115,21 @@ Widget can be identified by their uuid
 }
 ```
 
-Specific configuration goes in `properties`. Ex for an html widget:
+Specific configurations are in `properties`.
+
+Ex for an html widget:
 ```json
 {
     "type": "widget",
     "widgetType": "html",
     "uuid": "ca2bd99c-...",
     "properties": {
-        "id": "identifier set in front > style > advance",
-        "class": "class set in front > style > advance",
         "content":
             {
-            "fr": "<p>Contenu html en francais</p>",
+            "fr": "<p>Contenu html en français</p>",
             "en": "<p>Html text in english </p>" },
+        "id": "identifier set in front > style > advance",
+        "class": "class set in front > style > advance",
     }
 }
 ```
