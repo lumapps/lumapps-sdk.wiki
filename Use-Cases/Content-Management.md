@@ -128,11 +128,13 @@ Specific configuration goes in `properties`. Ex for an html widget:
 The `properties>id` (or class) could be used to simplify widget access from code and communication with design team.
 
 
-## Global Widget
+## Global Widget
 
 Global Widgets have one configuration that can be shared with many contents.
 
 ![Global Widget](./img/Global_Widget.png)
+
+<!-- https://www.lucidchart.com/documents/edit/265399ed-15f4-423d-ae0b-3ee846e1a092/0_0?beaconFlowId=15FDFE2708C85DCB -->
 
 Global widgets have a dedicated api : ̀`widget`. with this api you can list, get and update global widgets.
 

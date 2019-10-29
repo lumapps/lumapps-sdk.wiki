@@ -119,3 +119,28 @@ Update indexes
 save each element,
 **and wait a few seconds (4-5) between 2 saves**
 
+
+Code sample
+```python
+import time
+
+# Auth
+bearer = "xy...z"
+api_client = client.ApiClient(token=bearer)
+
+# Get metadata list
+metadata_list = api_client.get_call('metadata', 'list', instance=IDS['INSTANCE'], familyId=METADATA_ID, parent=METADATA_ID)
+
+# sort the list by the english name
+def key(meta):
+    return meta['name']['en'].lower()
+metadata_list = sorted(metadata_list, key=key)
+
+# recompute new index and save each metadata
+for index, metadata in enumerate(metadata_list):
+    print('saving : ', metadata['name'])
+    m['sortOrder'] = index
+    LA.get_call('metadata', 'save', body=metadata)
+    time.sleep(4)  # important to let the server recompute new indexes
+```
+
