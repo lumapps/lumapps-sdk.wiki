@@ -132,6 +132,7 @@ The `properties>id` (or class) could be used to simplify widget access from code
 
 Global Widgets have one configuration that can be shared with many contents.
 
+![Global Widget](./img/Global_Widget.png)
 
 Global widgets have a dedicated api : ̀`widget`. with this api you can list, get and update global widgets.
 
