@@ -30,7 +30,23 @@ feed = {
 }
 new_group = api.get_call('feed', 'save', body=group)
 ```
+## Update a group
 
+```python
+group = api.get_call('feed', 'get', uid=feedUid)
+
+# change group name then save
+
+group = api.get_call('feed', 'save', body=group)
+
+```
+## Delete a group
+
+```python
+# user feed/delete with the feed ui
+
+api.get_call('feed', 'delete', uid=feedUid)
+```
 ## Create a group synced with a existing google or microsoft group
 
 You first need to know the identity provider configuration:
@@ -85,7 +101,7 @@ To get the members of one or many feed, use the user/list endpoint with the feed
 feed_members = api.get_call('user', 'list', feeds=['1345'])
 
 ```
-## Add members to a group
+## update members of a group
 
 ```python
 body = {
