@@ -55,6 +55,9 @@ You can update basic information this way :
 
 ```
 user = api_client.get_call("user", "get", email="sample@email.com")
+# or
+user = api_client.get_call("user", "get", uid="123456789")
+
 
 user['lastName'] = "new lastName"
 
