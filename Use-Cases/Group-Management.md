@@ -94,8 +94,11 @@ Notes:
 - the group email should exist, in the other case the api will return an error.
 - only `google` and `microsoft` idp supports the group synchronization.
 - members are retrieved asynchronously by the server, you may need to wait before doing a member list request to have the full list of members.
--
-To get the members of one or many feed, use the user/list endpoint with the feed id in the `feeds` filter.
+
+
+## List the members of one or many feed
+
+use the user/list endpoint with the feed id in the `feeds` filter.
 
 ```python
 feed_members = api.get_call('user', 'list', feeds=['1345'])
