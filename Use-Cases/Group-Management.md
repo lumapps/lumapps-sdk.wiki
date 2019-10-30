@@ -21,7 +21,7 @@ api.iter_call('feedtype', 'list', instance="12345") # one one instance
 ## Create a group
 
 ```python
-feed = {
+group = {
     "customer": "123456789",
     "name": "Display name",
     "functionalInnerId": "any, for external use only",
