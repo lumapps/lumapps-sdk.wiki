@@ -6,8 +6,7 @@
 
 Use Cases
 
-<!-- - [Community Management](Community-Management) -->
-
+- [Community Management](Community-Management)
 - [Content Management](Content-Management)
 - [Role Management](Role-Management)
 - [Group Management](Group-Management)

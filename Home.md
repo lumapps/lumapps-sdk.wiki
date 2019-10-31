@@ -39,4 +39,4 @@ With the Chrome developper console , you can check request andresponse payload t
 - [Content Creation](./Content-Management)
 - [User Profile Update](./User-Profile-Update)
 - [Media creation](./Media-Creation)
-- Post Creation [Soon]
+- [Community Management](Community-Management)
