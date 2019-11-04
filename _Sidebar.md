@@ -2,7 +2,7 @@
 [Home](Home)
 
 - [Getting Started](https://github.com/lumapps/lumapps-sdk/#quick-start)
-- [CLI](CLI)
+- [Concepts](https://github.com/lumapps/lumapps-sdk/wiki/Concepts)
 
 Use Cases
 
@@ -29,3 +29,6 @@ Authentication
 
 - [With the sdk](Authentication-And-Connect)
 - [With low level Service-Discovery](Authentication-With-Service-Discovery)
+
+Other
+- [CLI](CLI)
