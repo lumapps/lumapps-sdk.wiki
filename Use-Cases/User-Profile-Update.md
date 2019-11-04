@@ -6,7 +6,6 @@ Profile fields are defined in a `User Directory` and populate through the user `
 
 If you have the user directory module `id` use a `content/get` call with this id.
 
-
 Else, get a list of user directory modules on an instance.
 
 ```python
@@ -27,7 +26,7 @@ user_directories = api.get_call(
 
 The ̀`user_directories` will be a list of user directory module.
 
-Each user directory module has a list of custom profile fields define in `template.components` and an `id` use later as USER_DIRECTORY_ID.
+Each user directory module has a list of custom profile fields define in `template.components` and an `uuid`.
 
 
 ```python
@@ -104,11 +103,11 @@ INSTANCE_ID = 'YYY'
 
 api_client = ApiClient()
 
-USER_DIRECTORY_MODULES_ID = '6486401110769664'
+USER_DIRECTORY_MODULE_ID = '6486401110769664'
 USER_TO_UPDATE_EMAIL = 'me@customer.com'
 
 # get user details corresponding to a user directory module
-userToUpdate = api_client.get_call('user', 'directory', 'get', email=USER_TO_UPDATE_EMAIL, contentId=USER_DIRECTORY_MODULES_ID)
+userToUpdate = api_client.get_call('user', 'directory', 'get', email=USER_TO_UPDATE_EMAIL, contentId=USER_DIRECTORY_MODULE_ID)
 
 # Update the value of "Title" (get uid from module definition).
 field1uid = 'be3363f3-4df8-4a93-b27c-9c8c69258801'
@@ -119,7 +118,7 @@ field2uid = 'b72127e4-867a-4aba-a843-70c11dc599ef'
 userToUpdate['customProfile'][field2uid] = '00 11 22 33 44 55 66'
 
 # /!\ To save a user in a user directory, you must add the user_directory ID in the user object.
-userToUpdate['contentId'] = USER_DIRECTORY_MODULES_ID
+userToUpdate['contentId'] = USER_DIRECTORY_MODULE_ID
 
 response = api_client.get_call('user', 'directory', 'save', body=userToUpdate)
 ```
