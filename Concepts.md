@@ -8,7 +8,7 @@ Properties to used for pagination:
 - `more`: the server has more results for you.
 
 ```
-# speudo code
+# pseudo code
 more = True
 cursor = None
 maxResults= 50
@@ -27,3 +27,15 @@ while more:
 - `more`: see Pagination.
 `fields`: some api allow to specify which fields should be returned in the response. It may be useful to reduce response size - for big list call.
 - `callId`: used only by the front application, ignore it.
+
+
+# Translation
+
+Most of the text are stored in `translatable` structure  (even if mention as string on the api def)
+
+```json
+"title" : {
+  "en": "Title",
+  "fr": "Titre"
+  }
+```
