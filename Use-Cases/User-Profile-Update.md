@@ -19,15 +19,14 @@ body = {
 
 # get user directory modules list
 user_directories = api.get_call(
-    "content", "list", body=body, fields="cursor,items(template/components, uid)")
-# nb: the fields parameter ask the api to return only the requested fields in the response,
-# the returned content could not be used for a save.
+    "content", "list", body=body)
 ```
 
-The ̀`user_directories` will be a list of user directory module.
+The ̀`user_directories` will be a list of user directory modules.
 
-Each user directory module has a list of custom profile fields define in `template.components` and an `uuid`.
-
+Each user directory module has :
+- a `uid` ( = `id`, we will use it as USER_DIRECTORY_MODULE_ID) 
+- a list of custom profile fields define in `template.components` , each with an `uuid`.
 
 ```python
 # example, this user directory module define 2 fields:
