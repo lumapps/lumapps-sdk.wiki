@@ -97,16 +97,21 @@ To update the user profile:
 - save
 
 ```python
+api_client = ApiClient()
+
 CUSTOMER_ID = 'XXX'
 INSTANCE_ID = 'YYY'
-
-api_client = ApiClient()
 
 USER_DIRECTORY_MODULE_ID = '6486401110769664'
 USER_TO_UPDATE_EMAIL = 'me@customer.com'
 
 # get user details corresponding to a user directory module
-user_to_update = api_client.get_call('user', 'directory', 'get', email=USER_TO_UPDATE_EMAIL, contentId=USER_DIRECTORY_MODULE_ID)
+user_to_update = api_client.get_call(
+    'user', 'directory', 'get',
+    email=USER_TO_UPDATE_EMAIL,
+    contentId=USER_DIRECTORY_MODULE_ID)
+
+# keep all user_to_update properties
 
 # NB : if `user_to_update` doesn't have the `customProfile` property, add it
 if "customProfile" not in userToUpadte:
@@ -124,7 +129,9 @@ user_to_update['customProfile'][field2uid] = '00 11 22 33 44 55 66'
 # /!\ you must add the user directory module id in the user object like this:
 user_to_update['contentId'] = USER_DIRECTORY_MODULE_ID
 
-response = api_client.get_call('user', 'directory', 'save', body=user_to_update)
+response = api_client.get_call(
+    'user', 'directory', 'save',
+    body=user_to_update)
 ```
 
 ```python
@@ -132,8 +139,9 @@ response = api_client.get_call('user', 'directory', 'save', body=user_to_update)
 # to get more users at once
 # use `POST user/directory/list body={'contentId':USER_DIRECTORY_MODULE_ID }`
 
-users_to_update_list = api_client.get_call('user', 'directory', 'list',
-  contentId=USER_DIRECTORY_MODULE_ID )
+users_to_update_list = api_client.get_call(
+    'user', 'directory', 'list',
+    contentId=USER_DIRECTORY_MODULE_ID )
 
 ```
 
