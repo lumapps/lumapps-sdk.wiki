@@ -25,7 +25,7 @@ user_directories = api.get_call(
 The ̀`user_directories` will be a list of user directory modules.
 
 Each user directory module has :
-- a `uid` ( = `id`, we will use it as USER_DIRECTORY_MODULE_ID) 
+- a `uid` ( = `id`, we will use it as USER_DIRECTORY_MODULE_ID)
 - a list of custom profile fields define in `template.components` , each with an `uuid`.
 
 ```python
@@ -106,25 +106,35 @@ USER_DIRECTORY_MODULE_ID = '6486401110769664'
 USER_TO_UPDATE_EMAIL = 'me@customer.com'
 
 # get user details corresponding to a user directory module
-userToUpdate = api_client.get_call('user', 'directory', 'get', email=USER_TO_UPDATE_EMAIL, contentId=USER_DIRECTORY_MODULE_ID)
+user_to_update = api_client.get_call('user', 'directory', 'get', email=USER_TO_UPDATE_EMAIL, contentId=USER_DIRECTORY_MODULE_ID)
 
-# NB : if `userToUpdate` doesn't have the `customProfile` property, add it
-if "customProfile" not in userToUpadte: 
-    userToUpdate['customProfile'] = {}
+# NB : if `user_to_update` doesn't have the `customProfile` property, add it
+if "customProfile" not in userToUpadte:
+    user_to_update['customProfile'] = {}
 
 # Update the value of "Title" (get uid from user directory module definition).
 field1uid = 'be3363f3-4df8-4a93-b27c-9c8c69258801'
-userToUpdate['customProfile'][field1uid] = 'Support Leader'
+user_to_update['customProfile'][field1uid] = 'Support Leader'
 
 # Update the value of "Mobile" (get uid from user directory module definition).
 field2uid = 'b72127e4-867a-4aba-a843-70c11dc599ef'
-userToUpdate['customProfile'][field2uid] = '00 11 22 33 44 55 66'
+user_to_update['customProfile'][field2uid] = '00 11 22 33 44 55 66'
 
 # /!\ To save a user in a user directory
 # /!\ you must add the user directory module id in the user object like this:
-userToUpdate['contentId'] = USER_DIRECTORY_MODULE_ID
+user_to_update['contentId'] = USER_DIRECTORY_MODULE_ID
 
-response = api_client.get_call('user', 'directory', 'save', body=userToUpdate)
+response = api_client.get_call('user', 'directory', 'save', body=user_to_update)
+```
+
+```python
+
+# to get more users at once
+# use `POST user/directory/list body={'contentId':USER_DIRECTORY_MODULE_ID }`
+
+users_to_update_list = api_client.get_call('user', 'directory', 'list',
+  contentId=USER_DIRECTORY_MODULE_ID )
+
 ```
 
 Warning:
