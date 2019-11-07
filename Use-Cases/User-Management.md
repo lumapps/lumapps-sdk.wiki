@@ -29,6 +29,9 @@ user ={
     "lastName": %last_name%,
     "accountType": "external"
 }
+
+# if you want to set a password, add `password` and `rePassword` to the user 
+
 saved_user = api_client.get_call("user", "save", body=user)
 
 saved_user_id, saved_user_name = saved_user.get("id"), saved_user.get("fullName")
