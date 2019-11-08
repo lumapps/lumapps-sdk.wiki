@@ -45,26 +45,28 @@ user ={
     "accountType": "external"
 }
 
-# if you want to set a password, add `password` and `rePassword` to the user 
+# if you want to set a password, add `password` and `rePassword` properties.
+# user ={
+#    ...
+#    "password": "1234567890"
+#    "rePassword": "1234567890"
+#}
 
 saved_user = api_client.get_call("user", "save", body=user)
 
-saved_user_id, saved_user_name = saved_user.get("id"), saved_user.get("fullName")
-
-print("User {} [{}] saved".format(saved_user_name, saved_user_id))
+saved_user_id = saved_user.get("id")
+saved_user_name = saved_user.get("fullName")
 
 ```
 
 ## Update a user
 
-You can update basic information this way : 
+You can update basic information this way :
 - email
 - firstName
 - lastName
 - status (enabled/disabled)
 - isHidden (this correspond to "visible in search and user director" in the admin)
-
-
 
 
 `api '/user/get'`, can by used with `email` or user `uid`
@@ -75,7 +77,6 @@ You can update basic information this way :
 user = api_client.get_call("user", "get", email="sample@email.com")
 # or
 user = api_client.get_call("user", "get", uid="123456789")
-
 
 user['lastName'] = "new lastName"
 
@@ -89,19 +90,15 @@ For group assignations, see [Group Management](./Group-Management)
 
 ## Deactivate a user
 
-First get existing user.
-
 ```
+# First get existing user.
 user = api_client.get_call("user", "get", email="sample@email.com")
-# or
+or
 user = api_client.get_call("user", "get", uid="123456789")
-```
-Change status
 
-```
+# change status
 user['status'] = "disabled"
-```
-Save
-```
+
+# save
 user = api_client.get_call("user", "save", body=user)
 ```
