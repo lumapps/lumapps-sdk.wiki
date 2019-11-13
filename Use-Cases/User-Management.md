@@ -67,6 +67,6 @@ user['lastName'] = "new lastName"
 user = api_client.get_call("user", "save", body=user)
 ```
 
-For profile data update, see [User Profile Update](../User-Profile-Update)
+For profile data update, see [User Profile Update](./User-Profile-Update)
 
-For group assignations, see [Group Management](../Group-Management)
+For group assignations, see [Group Management](./Group-Management)
