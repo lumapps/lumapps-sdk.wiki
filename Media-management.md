@@ -30,7 +30,7 @@ Note that the sharing is done based on the user who make the upload request.
 api = .... 
 body = {
 "fileName": <your_filename>,
-"lang": <the_mang_of_the_file>,
+"lang": <the_lang_of_the_file>,
 "parentPath": <you_doc_path_within_lumapps>,
 "shared": <wether_your_media_is_shared_or_not>,
 "success": "/upload",
