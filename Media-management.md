@@ -66,7 +66,11 @@ Here you have, if all goes well the new_media should contained the LumApps media
 
 Because the medias can be stored in folders, subfolders ... the docPath can be a bit cimplicated to understand
 
+* Base
+
 The basis is `provider=<a_provider>/site=<a_lumapps_site_di>`, with that docPath the media will be saved in the root folder of the media of the precised site.
+
+* With folder
 
 If you want to upload it in a folder, you will need the `folder id` and add it as the resource
 
