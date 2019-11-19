@@ -95,8 +95,7 @@ Notes:
 - only `google` and `microsoft` idp supports the group synchronization.
 - members are retrieved asynchronously by the server, you may need to wait before doing a member list request to have the full list of members.
 
-
-## List the members of one or many feed
+## List the members of one or many feed
 
 use the user/list endpoint with the feed id in the `feeds` filter.
 
