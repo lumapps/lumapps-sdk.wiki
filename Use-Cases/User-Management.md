@@ -9,6 +9,8 @@ Obtain the `apiclient̀` object using the Authentication method explained in [Ge
 
 ```python
 users = api_client.get_call("user", "list")
+# or
+user = api_client.get_call("user", "list", showHidden=True)
 
 for user in users:
     print(user.get("uid))
