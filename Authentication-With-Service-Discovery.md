@@ -91,7 +91,7 @@ def build_lumapps_service():
                     credentials=credentials,
                     discoveryServiceUrl='https://lumsites.appspot.com/_ah/api/discovery/v1/apis/lumsites/v1/rest')
     resp = service.user().getToken(customerId=CUSTOMER_ID, email="user@email.com")
-    # resp contains the "accessToken" , valid for 1h.
+    # resp contains the "accessToken" , valid for 24h.
 
     # C / next calls use only the user token 
     user_credentials = Credentials(resp['accessToken'])
