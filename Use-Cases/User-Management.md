@@ -10,11 +10,33 @@ Obtain the `apiclient̀` object using the Authentication method explained in [Ge
 ```python
 users = api_client.get_call("user", "list")
 # or
-user = api_client.get_call("user", "list", showHidden=True)
+users = api_client.get_call("user", "list", showHidden=True)
 
 for user in users:
     print(user.get("uid))
 ```
+
+Additional `list` parameters:
+
+*status* : `enabled` or `disabled`
+
+*types* : (list) `google`, `microsoft` or `external`.
+
+*feeds*: (list) id of feeds. response will contain the feeds members.
+
+*showHidden* : `True` or `False` show user hidden from search 
+
+*fields* : response will contain only specified properties
+```python
+users = api_client.get_call("user", "list", fields="items(email, uid)",
+print(users)
+>>{items: [
+>>    {email: "tt@tt.com", uid: "123456789"},
+>>    {email: "uu@uu.com", uid: "012345678"},
+>>    ...
+>>]}
+```
+
 
 
 ## Create a user
