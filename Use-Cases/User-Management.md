@@ -24,9 +24,9 @@ Additional `list` parameters:
 
 *feeds*: (list) id of feeds. response will contain the feeds members.
 
-*showHidden* : `True` or `False` show user hidden from search 
+*showHidden* : `True` or `False` show user hidden from search.
 
-*fields* : response will contain only specified properties
+*fields* : response will contain only specified properties.
 ```python
 users = api_client.get_call("user", "list", fields="items(email, uid)",
 print(users)
@@ -36,8 +36,7 @@ print(users)
 >>    ...
 >>]}
 ```
-
-
+*registeredSince* : return users registered in the last n days.
 
 ## Create a user
 
