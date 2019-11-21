@@ -20,7 +20,7 @@ Additional `list` parameters:
 
 *status* : `enabled` or `disabled`
 
-*types* : (list) `google`, `microsoft` or `external`.
+*types* : (list) `google`, `microsoft`, `okta` or `external`.
 
 *feeds*: (list) id of feeds. response will contain the feeds members.
 
