@@ -104,7 +104,8 @@ def build_lumapps_service():
 
     # ex user_service.user().get() will return the user profile
   
-    # it's also possible to use a direct GET call to https://lumsites.appspot.com/_ah/api/lumsites/v1/user/get
+    # it's also possible to use 
+    # a direct GET call to https://lumsites.appspot.com/_ah/api/lumsites/v1/user/get
     # using the token in the "Authorization" header
 
     return user_service
