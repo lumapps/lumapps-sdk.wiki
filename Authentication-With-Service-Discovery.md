@@ -79,31 +79,35 @@ from google.oauth2.credentials import Credentials
 from google.oauth2 import service_account
 
 
-scopes = ['https://www.googleapis.com/auth/userinfo.email']
+scopes = ["https://www.googleapis.com/auth/userinfo.email"]
 
 def build_lumapps_service():
     # A / create credential with the service account only
-    credentials = service_account.Credentials.from_service_account_info(json.load(open('service-account.json')))
+    credentials = service_account.Credentials.from_service_account_info(
+                     json.load(open("service-account.json")))
     credentials = credentials.with_scopes(scopes)
 
-    # B / connect to lumapps and ask the user/getToken url
-    service = build('lumsites', 'v1',
+    # B / connect to LumApps and ask the user/getToken url
+    discovery_url = "https://lumsites.appspot.com/_ah/api/discovery/v1/apis/lumsites/v1/rest"
+    service = build("lumsites", "v1",
                     credentials=credentials,
-                    discoveryServiceUrl='https://lumsites.appspot.com/_ah/api/discovery/v1/apis/lumsites/v1/rest')
-    resp = service.user().getToken(customerId=CUSTOMER_ID, email="user@email.com")
-    # resp contains the "accessToken" , valid for 24h.
+                    discoveryServiceUrl=discovery_url)
+
+    response = service.user().getToken(customerId=CUSTOMER_ID, email="user@email.com")
+    # response contains the "accessToken" and "expiresAt" (valid for 24h)
 
     # C / next calls use only the user token 
     user_credentials = Credentials(resp['accessToken'])
-    user_service = build('lumsites', 'v1',
+    user_service = build("lumsites", "v1",
                     credentials=user_credentials,
-                    discoveryServiceUrl='https://lumsites.appspot.com/_ah/api/discovery/v1/apis/lumsites/v1/rest')
+                    discoveryServiceUrl=discovery_url)
 
     # ex user_service.user().get() will return the user profile
+  
     # it's also possible to use a direct GET call to https://lumsites.appspot.com/_ah/api/lumsites/v1/user/get
-    # using the token in the "Autorization" header
+    # using the token in the "Authorization" header
 
-    
     return user_service
 
 ```
+
