@@ -29,6 +29,17 @@ while more:
 - `callId`: used only by the front application, ignore it.
 - `fields` : response will contain only specified properties.
 
+Fields example 
+```python
+users = api_client.get_call("user", "list", fields="items(email, uid)",
+print(users)
+>>{items: [
+>>    {email: "tt@tt.com", uid: "123456789"},
+>>    {email: "uu@uu.com", uid: "012345678"},
+>>    ...
+>>]}
+```
+
 # Translation
 
 Most of the text are stored in `translatable` structure  (even if mention as string on the api def)
