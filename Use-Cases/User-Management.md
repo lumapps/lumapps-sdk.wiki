@@ -93,3 +93,23 @@ user = api_client.get_call("user", "save", body=user)
 For profile data update, see [User Profile Update](./User-Profile-Update)
 
 For group assignations, see [Group Management](./Group-Management)
+
+
+## Deactivate a user
+
+First get existing user.
+
+```
+user = api_client.get_call("user", "get", email="sample@email.com")
+# or
+user = api_client.get_call("user", "get", uid="123456789")
+```
+Change status
+
+```
+user['status'] = "disabled"
+```
+Save
+```
+user = api_client.get_call("user", "save", body=user)
+```
