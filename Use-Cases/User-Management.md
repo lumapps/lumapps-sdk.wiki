@@ -27,15 +27,7 @@ Additional `list` parameters:
 *showHidden* : `True` or `False` show user hidden from search.
 
 *fields* : response will contain only specified properties.
-```python
-users = api_client.get_call("user", "list", fields="items(email, uid)",
-print(users)
->>{items: [
->>    {email: "tt@tt.com", uid: "123456789"},
->>    {email: "uu@uu.com", uid: "012345678"},
->>    ...
->>]}
-```
+
 *registeredSince* : return users registered in the last n days.
 
 ## Create a user
