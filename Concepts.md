@@ -27,7 +27,7 @@ while more:
 - `more`: see Pagination.
 `fields`: some api allow to specify which fields should be returned in the response. It may be useful to reduce response size - for big list call.
 - `callId`: used only by the front application, ignore it.
-
+- `fields` : response will contain only specified properties.
 
 # Translation
 
