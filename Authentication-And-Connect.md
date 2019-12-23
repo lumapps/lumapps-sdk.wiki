@@ -8,7 +8,7 @@ Follow step 1 in [LumApps Api documentation](https://api.lumapps.com/docs/start)
 
 
 ```python
-from lumapps.api import ApiClient
+from lumapps.api import client
 
 auth_info = {
 "CLIENT_ID": 'XXX.apps.googleusercontent.com',
@@ -18,8 +18,16 @@ auth_info = {
 # or
 auth_info = "a service_account.json content"
 
-api = ApiClient(auth_info=auth_info)
+api = client(auth_info=auth_info)
+```
+You may need to set the base url depending on which environment you are :
 
+```python
+api_info = {"base_url": "https://sites-ms.lumapps.com"}) 
+
+api = client(
+    auth_info=auth_info, 
+    api_info=api_info)
 ```
 
 # Authentication using Low level Google Service Disovery
