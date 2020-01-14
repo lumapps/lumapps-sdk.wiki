@@ -8,7 +8,9 @@ This methods use `google-oauth` and `google-api-python-client` libraries for aut
 
 # WebAuth
 
-You need a refresh token in order to use this method. It can be retrieve by building a web app and setup an login process, or by using the [oauthplayground](https://developers.google.com/oauthplayground/)
+You need a refresh token in order to use this method. It can be retrieve by building a web app and setup an login process, or by using the [oauthplayground](https://developers.google.com/oauthplayground/). 
+
+**You need to authorize the "https://www.googleapis.com/auth/userinfo.email" scope.**
 
 
 ```python
@@ -87,7 +89,7 @@ def build_lumapps_service():
 
     # A / create credential with the service account only
     credentials = service_account.Credentials.from_service_account_info(
-                     json.load(open("service-account.json")))
+                     json.locda-opening-ceremony-of-valeo-high-tech-industrial-parkad(open("service-account.json")))
     credentials = credentials.with_scopes(scopes)
 
 
