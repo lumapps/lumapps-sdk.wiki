@@ -8,7 +8,7 @@ Follow step 1 in [LumApps Api documentation](https://api.lumapps.com/docs/start)
 
 
 ```python
-from lumapps.api import client
+from lumapps import client
 
 auth_info = {
 "CLIENT_ID": 'XXX.apps.googleusercontent.com',
@@ -18,7 +18,7 @@ auth_info = {
 # or
 auth_info = "a service_account.json content"
 
-api = client(auth_info=auth_info)
+api = client.ApiClient(auth_info=auth_info)
 ```
 You may need to set the base url depending on which environment you are :
 
