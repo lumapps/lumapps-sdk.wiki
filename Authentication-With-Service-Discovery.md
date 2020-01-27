@@ -89,7 +89,7 @@ def build_lumapps_service():
 
     # A / create credential with the service account only
     credentials = service_account.Credentials.from_service_account_info(
-                     json.locda-opening-ceremony-of-valeo-high-tech-industrial-parkad(open("service-account.json")))
+                     json.load(open("service-account.json")))
     credentials = credentials.with_scopes(scopes)
 
 
