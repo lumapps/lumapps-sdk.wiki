@@ -8,9 +8,11 @@ This methods use `google-oauth` and `google-api-python-client` libraries for aut
 
 # WebAuth
 
-You need a refresh token in order to use this method. It can be retrieve by building a web app and setup an login process, or by using the [oauthplayground](https://developers.google.com/oauthplayground/). 
+You can use this [scenario](https://developers.google.com/identity/protocols/OAuth2#webserver).
 
-**You need to authorize the "https://www.googleapis.com/auth/userinfo.email" scope.**
+**You have to authorize the "https://www.googleapis.com/auth/userinfo.email" scope.**
+
+You need a refresh token in order to use this method. It can be retrieve by building a web app and setup an login process, or by using the [oauthplayground](https://developers.google.com/oauthplayground/). 
 
 
 ```python
