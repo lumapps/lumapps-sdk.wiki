@@ -41,7 +41,7 @@ def build_lumapps_service():
 
 ```
 
-# Service account with delegation
+# Service account with GSuite delegation
 
 Service account must have [domain wide delegation](https://developers.google.com/admin-sdk/directory/v1/guides/delegation) to use this method.
 
@@ -73,7 +73,7 @@ def build_lumapps_service():
 
 ```
 
-# Service account without delegation
+# Service account with LumApps delegation
 
 Ask LumApps Lab to register your service account `clientId` on your customer. This allow the service account to retrieve access token for any user on your LumApps platform.
 
