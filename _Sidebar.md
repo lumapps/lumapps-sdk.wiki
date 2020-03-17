@@ -6,25 +6,28 @@
 
 Use Cases
 
-- [Community Management](Community-Management)
 - [Content Management](Content-Management)
-- [Role Management](Role-Management)
-- [Group Management](Group-Management)
+    - [Widgets](Widgets)
+    - [Global Widget](Global-Widget)
+
 - [User Management](User-Management)
-- [User Profile Update](User-Profile-Update)
-- [Get User through directory field filter](Get-User-through-directory-field-filter)
+    - [Group Management](Group-Management)
+    - [User Profile Update](User-Profile-Update)
+    - [Get User through directory field filter](Get-User-through-directory-field-filter)
 - [Metadata](Metadata)
 - [Media Management](Media-management)
-- [Global Widget](Global-Widget)
+- [Role Management](Role-Management)
+- [Community Management](Community-Management)
 
-Snippets
-
-- [Media](Use-Media)
 
 
 Tutorials
 
 - [Content from template](Content-manipulation-tutorial)
+
+Snippets
+
+- [Media](Use-Media)
 
 Authentication
 
