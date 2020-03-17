@@ -15,6 +15,7 @@ Use Cases
 - [Get User through directory field filter](Get-User-through-directory-field-filter)
 - [Metadata](Metadata)
 - [Media Management](Media-management)
+- [Global Widget](Global-Widget)
 
 Snippets
 
@@ -30,5 +31,4 @@ Authentication
 - [With the sdk](Authentication-And-Connect)
 - [With low level Service-Discovery](Authentication-With-Service-Discovery)
 
-Other
-- [CLI](CLI)
+
