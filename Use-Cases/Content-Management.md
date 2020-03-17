@@ -162,5 +162,6 @@ Ex for an html widget:
 
 The `properties>id` (or class) could be used to simplify widget access from code and communication with design team.
 
+See [Global Widgets](https://github.com/lumapps/lumapps-sdk/wiki/Global-Widget) for widgets defined at instance level.
 
 
