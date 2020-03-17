@@ -104,6 +104,28 @@ Widgets are directly placed in this structure.
 ```
 You should iterate over all the structure to find the correct widget to update.
 
+## Content.thumbnail
+
+A content can have a thumbnail, that is a picture associated to it that show when listed in a content-list widget for instance.
+
+Your media should be uploaded on LumApps, see [Media Management](https://github.com/lumapps/lumapps-sdk/wiki/Media-management) 
+
+### Update an existing thumbnail
+
+```python
+# First get the content
+content = api.get_call('content/get', uid="6448894901878784")
+
+# Update the thumbnail field by the media blob key 
+new_content = {
+  ...
+  "thumbnail": <your_new_blob_key>
+}
+
+# Resave the content
+api.get_call('content/save', body=new_content)
+```
+
 ## Widget
 
 Widget are placed in the `content.template` tree.
@@ -264,22 +286,3 @@ widget['properties']['content']['en'] = "<p>updated content</p>"
 saved_widget = api.get_call('widget/save', body=widget)
 ```
 
-## Content thumbnail
-
-A content can have a thumbnail, that is a picture associated to it that show when listed in a content-list widget for instance.
-
-### Update an existing thumbnail
-
-```python
-# First get the content
-content = api.get_call('content/get', uid="6448894901878784")
-
-# Update the thumbnail field by the media blob key 
-new_content = {
-  ...
-  "thumbnail": <your_new_blob_key>
-}
-
-# Resave the content
-api.get_call('content/save', body=new_content)
-```
