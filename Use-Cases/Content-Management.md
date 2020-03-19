@@ -1,5 +1,3 @@
-
-
 # Content listing
 The `lang` parameter is mandatory for this call.
 
@@ -21,18 +19,18 @@ NB: `content.uid` = `content.id`
 
 # Content update
 
-Get content with `action=PAGE_EDIT` to have all relevant data.
+Get content with `action=PAGE_EDIT` to have all the relevant data.
 
 ```python
 content = api.get_call("content/get", uid="5386179638984704", action="PAGE_EDIT")
 ```
 
-Note: the version number is used to lock ressource. You have to put the last version number of a content in `version` to be allowed to update a content, else a bad request:"CONTENT_NOT_UP_TO_DATE" will be returned.
+Note: the version number is used to lock the resource. You have to put the last version number of a content in `version` to be allowed to update a content, else a bad request: "CONTENT_NOT_UP_TO_DATE" will be returned.
 
 # Content creation
 
 
-The simplest way to create content is to use an existing template. This template will define all design configuration.
+The simplest way to create content is to use an existing template. This template will define all design configurations.
 
 ```python
 
@@ -53,7 +51,11 @@ new_content = {
 }
 
 new_content_saved = api.get_call("content/save", body=new_content)
+
 ```
+
+To create content on behalf of other users you have to be connected with this user.
+
 
 ---
 # Objects explanation
@@ -71,9 +73,6 @@ new_content_saved = api.get_call("content/save", body=new_content)
     "authorId": "23142536879786754" # set at creation time with the connected user
 }
 ```
-
-To create content on behalf other users you have to be connected with this user.
-
 
 ## Content.template
 
@@ -106,9 +105,15 @@ You should iterate over all the structure to find the correct widget to update.
 
 ## Content.thumbnail
 
-A content can have a thumbnail, that is a picture associated to it that show when listed in a content-list widget for instance.
+A content can have a thumbnail, it's a picture associated with it and shows when listed in a content-list widget for instance.
 
 Your media should be uploaded on LumApps, see [Media Management](https://github.com/lumapps/lumapps-sdk/wiki/Media-management) 
+
+- You can fetch the thumbnail in different sizes by adding a parameter (`=s<size>`) at the end of the URL.
+
+I.E. `https://domain.com/id_thumbnail_hjkdhd574164dsq54d=s480` will return the image with a width of 480px.
+If you use a size larger than the actual image. It will return the full-sized image.
+
 
 ### Update an existing thumbnail
 
@@ -128,9 +133,9 @@ api.get_call('content/save', body=new_content)
 
 ## Widget
 
-Widget are placed in the `content.template` tree.
+Widgets are placed in the `content.template` tree.
 
-Widget can be identified by their uuid
+Widgets can be identified by their UUID
 
 ```json
 {
@@ -142,7 +147,7 @@ Widget can be identified by their uuid
 
 Specific configurations are in `properties`.
 
-Ex for an html widget:
+Ex for an HTML widget:
 ```json
 {
     "type": "widget",
@@ -160,10 +165,10 @@ Ex for an html widget:
 }
 ```
 
-The `properties>id` (or class) could be used to simplify widget access from code and communication with design team.
+The `properties>id` (or class) could be used to simplify widget access from code and communication with the design team.
 
 See [Widgets](https://github.com/lumapps/lumapps-sdk/wiki/Widgets) for specific configurations.
 
-See [Global Widgets](https://github.com/lumapps/lumapps-sdk/wiki/Global-Widget) for widgets defined at instance level.
+See [Global Widgets](https://github.com/lumapps/lumapps-sdk/wiki/Global-Widget) for widgets defined at the instance level.
 
 
