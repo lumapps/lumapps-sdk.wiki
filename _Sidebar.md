@@ -18,7 +18,7 @@ Use Cases
 - [Media Management](Media-management)
 - [Role Management](Role-Management)
 - [Community Management](Community-Management)
-
+- [Notifications](Notifications)
 
 
 Tutorials
