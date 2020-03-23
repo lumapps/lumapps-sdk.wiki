@@ -55,7 +55,26 @@
         ],
         [...]
     },
+    [...]
+}
+```
 
+# Metadata selector 
+
+Set the list of `metadata` value id you want to display. The widget display them in the right selector.
+See [metadata](../Metadata) for how to retrieve metadata values
+
+```
+{
+    "type": "widget",
+    "widgetType": "metadata",
+    "uuid": "ed1330ac-...",
+    "properties": {
+         "metadata": [
+             "5831219767017472"
+         ],
+        [...]
+    },
     [...]
 }
 ```
