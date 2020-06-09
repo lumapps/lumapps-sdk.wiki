@@ -167,11 +167,11 @@ Ex for an HTML widget:
 
 The `properties>id` (or class) could be used to simplify widget access from code and communication with the design team.
 
-### Working on widgets more easily
+**Working on widgets more easily**
 
 To help you work on widget some helpers are available in the lumapps sdk
 
-```
+```python
 from lumapps.api.client import ApiClient
 from lumapps.api.helpers import widgets as widgets_helper
 
