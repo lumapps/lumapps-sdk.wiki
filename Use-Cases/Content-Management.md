@@ -167,6 +167,27 @@ Ex for an HTML widget:
 
 The `properties>id` (or class) could be used to simplify widget access from code and communication with the design team.
 
+### Working on widgets more easily
+
+To help you work on widget some helpers are available in the lumapps sdk
+
+```
+from lumapps.api.client import ApiClient
+from lumapps.api.helpers import widgets as widgets_helper
+
+client = ApiClient(token="<your_token>") 
+content = client.get_call("content/get") # get the lumapps content
+
+# return the first found widget with the property widgetType equal to video
+video_widget = widgets_helper.find_widget(content, widgetType="video")
+
+# return all widgets with the property widgetType equal to video
+all_video_widgets = widgets_helper.find_all_widgets(content, widgetType="video")
+
+# return the first found widgetwith the property uuid equal test
+widget_with_uuid_test = widgets_helper.find_widget(content, uuid="test")
+```
+
 See [Widgets](https://github.com/lumapps/lumapps-sdk/wiki/Widgets) for specific configurations.
 
 See [Global Widgets](https://github.com/lumapps/lumapps-sdk/wiki/Global-Widget) for widgets defined at the instance level.
