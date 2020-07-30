@@ -76,7 +76,7 @@ To create content on behalf of other users you have to be connected with this us
 
 ## Content.template
 
-The `template` property contains the whole page structure. 
+The `template` property contains the whole page structure.
 
 Widgets are directly placed in this structure.
 
@@ -107,12 +107,32 @@ You should iterate over all the structure to find the correct widget to update.
 
 A content can have a thumbnail, it's a picture associated with it and shows when listed in a content-list widget for instance.
 
-Your media should be uploaded on LumApps, see [Media Management](https://github.com/lumapps/lumapps-sdk/wiki/Media-management) 
+Your media should be uploaded on LumApps, see [Media Management](https://github.com/lumapps/lumapps-sdk/wiki/Media-management)
 
 - You can fetch the thumbnail in different sizes by adding a parameter (`=s<size>`) at the end of the URL.
 
 I.E. `https://domain.com/id_thumbnail_hjkdhd574164dsq54d=s480` will return the image with a width of 480px.
 If you use a size larger than the actual image. It will return the full-sized image.
+
+## Content.editors
+
+Content editors contains the list of feeds (LumApps groups) being able to edit the content. ([api doc](https://apiv1.lumapps.com/#operation/Content/Save))
+
+It's a list if feeds id ( see [Group Management](./Group-Management))
+
+```python
+# First get the content
+content = api.get_call('content/get', uid="6448894901878784")
+
+# Update the thumbnail field by the media blob key
+content = {
+  ...
+  "editors": ["1234567890", "0987654321"]
+}
+
+# Resave the content
+api.get_call('content/save', body=content)
+```
 
 
 ### Update an existing thumbnail
@@ -121,14 +141,14 @@ If you use a size larger than the actual image. It will return the full-sized im
 # First get the content
 content = api.get_call('content/get', uid="6448894901878784")
 
-# Update the thumbnail field by the media blob key 
-new_content = {
+# Update the thumbnail field by the media blob key
+content = {
   ...
   "thumbnail": <your_new_blob_key>
 }
 
 # Resave the content
-api.get_call('content/save', body=new_content)
+api.get_call('content/save', body=content)
 ```
 
 ## Widget
@@ -157,7 +177,7 @@ Ex for an HTML widget:
         "content":
             {
             "fr": "<p>Contenu html en français</p>",
-            "en": "<p>Html text in english </p>" 
+            "en": "<p>Html text in english </p>"
             },
         "id": "identifier set in front > style > advance",
         "class": "class set in front > style > advance",
@@ -175,7 +195,7 @@ To help you work on widget some helpers are available in the lumapps sdk
 from lumapps.api.client import ApiClient
 from lumapps.api.helpers import widgets as widgets_helper
 
-client = ApiClient(token="<your_token>") 
+client = ApiClient(token="<your_token>")
 content = client.get_call("content/get") # get the lumapps content
 
 # return the first found widget with the property widgetType equal to video
